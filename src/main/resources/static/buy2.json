@@ -1,0 +1,10 @@
+{
+   
+  "trade": {
+    "account": "102222566756",
+    "security":"EGD123",
+    "type": "SELL",
+    "amount": 10000,
+    "timestamp":"2025-11-04T21:15:33Z"
+  }
+}

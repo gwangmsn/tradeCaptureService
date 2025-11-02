@@ -1,0 +1,10 @@
+{
+   
+  "trade": {
+    "account": "102234564123",
+    "security":"ABC123",
+    "type": "BUY",
+    "amount": 10000,
+    "timestamp":"2025-11-04T21:15:33Z"
+  }
+}

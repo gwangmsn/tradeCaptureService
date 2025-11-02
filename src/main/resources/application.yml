@@ -1,0 +1,15 @@
+server:
+  port: 8080
+spring:
+  application:
+    name=trade:
+  docker:
+    compose:
+      enabled: false
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
