@@ -1,15 +1,50 @@
 server:
   port: 8080
+  error:
+    whitelabel:
+      enabled: false
+
+
 spring:
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+  output:
+    ansi:
+      enabled: always
   application:
-    name=trade:
+    name: stocktrading
   docker:
     compose:
       enabled: false
+# swagger
+  swagger:
+    username: admin
+    passowrd: password
 springdoc:
   api-docs:
-    enabled: true
     path: /v3/api-docs
   swagger-ui:
     enabled: true
+    tryItOutEnabled: true
+    filter: true
     path: /swagger-ui.html
+# logger
+logging:
+  level:
+    root: info
+    org:
+    springframework:
+      security: error
+#kafka
+kafka:
+  topic:
+    comsumer: instructions.inbound
+    producer: instructions.outbound
+
+#encryption
+jasypt:
+  encryptor:
+    password: MyStr0ngSecrtKey@134#
+

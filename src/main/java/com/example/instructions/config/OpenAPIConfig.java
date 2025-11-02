@@ -1,4 +1,4 @@
-package com.stocktrading.config;
+package com.example.instructions.config;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Contact;

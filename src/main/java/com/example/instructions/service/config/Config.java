@@ -1,4 +1,4 @@
-package com.example.instructions.config;
+package com.example.instructions.service.config;
 
 public class Config {
     public static final String CONSUMER_VALUE_DESERIALIZER_SERIALIZED_CLASS = "value.deserializer.serializedClass";
@@ -8,4 +8,5 @@ public class Config {
     public static final int MULTIPLE_PARTITIONS = 5;
     public static final int SINGLE_PARTITION = 1;
     public static final short REPLICATION_FACTOR = 1;
+    public static final String OUTPUT_TOPIC = "instructions.outbound";
 }

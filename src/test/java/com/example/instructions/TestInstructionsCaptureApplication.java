@@ -1,11 +1,11 @@
-package com.stocktrading;
+package com.example.instructions;
 
 import org.springframework.boot.SpringApplication;
 
-public class TestStockTradingApplication {
+public class TestInstructionsCaptureApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.from(StockTradingApplication::main).with(TestcontainersConfiguration.class).run(args);
+		SpringApplication.from(InstructionsCaptureApplication::main).with(TestcontainersConfiguration.class).run(args);
 	}
 
 }

@@ -1,13 +1,13 @@
-package com.stocktrading;
+package com.example.instructions;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class StockTradingApplication {
+public class InstructionsCaptureApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(StockTradingApplication.class, args);
+		SpringApplication.run(InstructionsCaptureApplication.class, args);
 	}
 
 }
